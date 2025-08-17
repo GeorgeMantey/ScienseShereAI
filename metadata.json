@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": " ScienceSphere AI complete",
+  "description": "",
+  "prompt": ""
+}
